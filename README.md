@@ -8,14 +8,18 @@ Data privacy laws give people rights over their personal data and place obligati
 
 ## What is inside
 
-- `01-what-counts-as-personal-data.md` how the laws define personal data.
-- `02-gdpr-overview.md` the EU framework, lawful bases, and consent.
-- `03-ccpa-cpra-overview.md` the California framework and its rights.
-- `04-rights-compliance-and-penalties.md` data subject rights, who must comply, and the cost of getting it wrong.
+- [01-what-counts-as-personal-data.md](01-what-counts-as-personal-data.md) how the laws define personal data.
+- [02-gdpr-overview.md](02-gdpr-overview.md) the EU framework, lawful bases, and consent.
+- [03-ccpa-cpra-overview.md](03-ccpa-cpra-overview.md) the California framework and its rights.
+- [04-rights-compliance-and-penalties.md](04-rights-compliance-and-penalties.md) data subject rights, who must comply, and the cost of getting it wrong.
 
 ## The stance
 
 This reference explains the shared concepts behind modern privacy laws in plain terms so a non-lawyer can grasp what the rules are about. It deliberately stays general. Specific obligations depend on your jurisdiction, your data, and your role, and those questions belong with a qualified professional.
+
+## More
+
+Part of a catalog of single-file browser tools and plain-language references, all MIT licensed and dependency-free: [0xelitesystem.github.io](https://0xelitesystem.github.io/). Built by [elitesystem.ai](https://elitesystem.ai).
 
 ## License
 
